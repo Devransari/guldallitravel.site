@@ -11,7 +11,7 @@ VIP şoförlü araç kiralama, havalimanı transferi ve özel tur organizasyonla
 https://devransari.github.io/guldallitravel.site/
 
 ## Ekran Görüntüleri
-![turlar sayfası görünümü](resimler/1.jpg)
-![iletişim sayfası görünümü](resimler/2.jpg)
-![ana sayfa Görünümü](resimler/3.jpg)
-![filo sayfası Görünümü](resimler/4.jpg)
+![turlar sayfası görünümü](resimler/1.png)
+![iletişim sayfası görünümü](resimler/2.png)
+![ana sayfa Görünümü](resimler/3.png)
+![filo sayfası Görünümü](resimler/4.png)

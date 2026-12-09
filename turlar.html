@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turlarımız | GÜLDALLI TRAVEL</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <div class="top-contact">
+                <span><i class="fa-regular fa-envelope"></i> info@guldallitravel.com</span>
+                <span><i class="fa-solid fa-phone"></i> +90 545 426 9571</span>
+            </div>
+        </div>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-flex">
+            <a href="index.html" class="brand">
+                <span class="brand-title">GÜLDALLI TRAVEL</span>
+                <span class="brand-sub">VIP TRANSFER &amp; TUR</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">ANASAYFA</a>
+                <a href="hakkimizda.html">HAKKIMIZDA</a>
+                <a href="hizmetlerimiz.html">HİZMETLERİMİZ</a>
+                <a href="araclar.html">ARAÇLAR</a>
+                <a href="turlar.html">TURLAR</a>
+                <a href="iletisim.html" class="nav-cta">İLETİŞİM</a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menü">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+<main>
+    <!-- Turlarımız -->
+    <section class="section" id="turlar">
+        <div class="container">
+            <div class="section-center">
+                <span class="section-label">TURLARIMIZ</span>
+                <h2>Özel Tur Paketleri</h2>
+                <p class="section-sub">Tüm turlarımız lüks VIP araçlarımızla, deneyimli şoförler eşliğinde gerçekleşmektedir.</p>
+            </div>
+
+            <div class="cards-grid-3">
+                <!-- Tur 1 -->
+                <div class="media-card">
+                    <div class="media-thumb">
+                        <img src="https://images.unsplash.com/photo-1641128324972-af3212f0f6bd?auto=format&fit=crop&w=900&q=80" alt="Kapadokya VIP Turu">
+                        <span class="badge-top"><i class="fa-regular fa-clock"></i> 2 Gece 3 Gün</span>
+                    </div>
+                    <div class="media-body">
+                        <h3>Kapadokya VIP Keşif Turu</h3>
+                        <p class="media-desc">Göreme, Uçhisar, yeraltı şehirleri ve gün doğumu balon seyri. Kapıdan kapıya özel Vito ulaşımı.</p>
+                        <div class="tour-footer">
+                            <div class="tour-price">
+                                <small>ARAÇ BAŞI BAŞLANGIÇ</small>
+                                <strong>₺16.500</strong>
+                            </div>
+                            <button class="btn-amber" onclick="selectItemForOffer('Tur Talebi: Kapadokya VIP Keşif Turu (2 Gece 3 Gün)')">REZERVASYON</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tur 2 -->
+                <div class="media-card">
+                    <div class="media-thumb">
+                        <img src="https://images.unsplash.com/photo-1527838832700-5059252407fa?auto=format&fit=crop&w=900&q=80" alt="Bursa Uludağ VIP Turu">
+                        <span class="badge-top"><i class="fa-regular fa-clock"></i> Günübirlik VIP</span>
+                    </div>
+                    <div class="media-body">
+                        <h3>Bursa &amp; Uludağ Özel Turu</h3>
+                        <p class="media-desc">Uludağ zirve, Cumalıkızık tarihi köyü, Ulu Cami ve teleferik deneyimi. Size özel bekleme süreli araç.</p>
+                        <div class="tour-footer">
+                            <div class="tour-price">
+                                <small>ARAÇ BAŞI BAŞLANGIÇ</small>
+                                <strong>₺7.500</strong>
+                            </div>
+                            <button class="btn-amber" onclick="selectItemForOffer('Tur Talebi: Bursa & Uludağ Özel Turu (Günübirlik)')">REZERVASYON</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tur 3 -->
+                <div class="media-card">
+                    <div class="media-thumb">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Sapanca Maşukiye Turu">
+                        <span class="badge-top"><i class="fa-regular fa-clock"></i> Günübirlik VIP</span>
+                    </div>
+                    <div class="media-body">
+                        <h3>Sapanca &amp; Maşukiye Doğa Turu</h3>
+                        <p class="media-desc">Sapanca Gölü kıyısı, Maşukiye şelaleleri, Cam Teras ve ATV safari rotalarıyla dolu huzurlu bir gün.</p>
+                        <div class="tour-footer">
+                            <div class="tour-price">
+                                <small>ARAÇ BAŞI BAŞLANGIÇ</small>
+                                <strong>₺5.800</strong>
+                            </div>
+                            <button class="btn-amber" onclick="selectItemForOffer('Tur Talebi: Sapanca & Maşukiye Doğa Turu (Günübirlik)')">REZERVASYON</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>İLETİŞİM</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Beylikdüzü, İstanbul</p>
+                <p><i class="fa-regular fa-envelope"></i> info@guldallitravel.com</p>
+                <p><i class="fa-solid fa-phone"></i> +90 545 426 9571</p>
+                <p class="muted-small">İstek ve önerilerinizi bizimle paylaşabilirsiniz.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>GÜLDALLI TRAVEL</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">• Anasayfa</a></li>
+                    <li><a href="hakkimizda.html">• Hakkımızda</a></li>
+                    <li><a href="hizmetlerimiz.html">• Hizmetlerimiz</a></li>
+                    <li><a href="araclar.html">• Araçlar</a></li>
+                    <li><a href="turlar.html">• Turlar</a></li>
+                    <li><a href="iletisim.html">• İletişim</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>ARAÇLAR</h4>
+                <ul class="footer-links">
+                    <li><a href="araclar.html">• Mercedes-Benz Vito VIP</a></li>
+                    <li><a href="araclar.html">• Mercedes-Benz Vito VIP</a></li>
+                    <li><a href="araclar.html">• Mercedes-Benz Vito VIP</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>DENEYİMİNİZİ PAYLAŞIN</h4>
+                <p class="muted-small">Bizi tercih ettiğiniz için teşekkür ederiz. Deneyiminizi bizimle paylaşın!</p>
+                <a href="iletisim.html" class="btn-amber btn-sm">YETKİLİ İLE İLETİŞİME GEÇİN</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© Güldalli Travel - Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-actions">
+        <a href="iletisim.html" class="float-btn chat-btn" title="İletişim"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/905454269571" target="_blank" class="float-btn wa-btn" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GÜLDALLI TRAVEL | VIP Transfer &amp; Tur</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Üst İletişim Barı -->
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <div class="top-contact">
+                <span><i class="fa-regular fa-envelope"></i> info@guldallitravel.com</span>
+                <span><i class="fa-solid fa-phone"></i> +90 545 426 9571</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Üst Menü -->
+    <header class="navbar">
+        <div class="container nav-flex">
+            <a href="index.html" class="brand">
+                <span class="brand-title">GÜLDALLI TRAVEL</span>
+                <span class="brand-sub">VIP TRANSFER &amp; TUR</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">ANASAYFA</a>
+                <a href="hakkimizda.html">HAKKIMIZDA</a>
+                <a href="hizmetlerimiz.html">HİZMETLERİMİZ</a>
+                <a href="araclar.html">ARAÇLAR</a>
+                <a href="turlar.html">TURLAR</a>
+                <a href="iletisim.html" class="nav-cta">İLETİŞİM</a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menü">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+<main>
+    <!-- Hero & Sağda Teklif Formu -->
+    <section class="hero" id="anasayfa">
+        <div class="hero-bg"></div>
+        <div class="hero-gradient"></div>
+        <div class="container hero-grid">
+            <div class="hero-left">
+                <span class="eyebrow">VIP ŞOFÖRLÜ ARAÇ KİRALAMA</span>
+                <h1>Konforlu Ve Lüks<br>Bir Yolculuk</h1>
+                <p class="hero-sub">TRANSFER &amp; TUR</p>
+            </div>
+
+            <div class="hero-right">
+                <form class="offer-card sim-form" id="heroOfferForm" data-form-type="Teklif">
+                    <div class="form-row-2">
+                        <input type="text" name="ad_soyad" placeholder="Ad-Soyad" required>
+                        <input type="email" name="email" placeholder="E-mail" required>
+                    </div>
+                    <div class="form-row-2">
+                        <input type="tel" name="telefon" placeholder="Telefon numarası" required>
+                        <input type="number" name="yolcu" min="1" placeholder="Yolcu sayısı" required>
+                    </div>
+                    <textarea name="mesaj" id="heroMessage" rows="3" placeholder="Mesaj..."></textarea>
+                    <button type="submit" class="btn-amber w-100">TEKLİF AL</button>
+                    <div class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hızlı Keşif Kartları (Diğer Sayfalara Geçiş) -->
+    <section class="section">
+        <div class="container">
+            <div class="section-center">
+                <span class="section-label">KEŞFEDİN</span>
+                <h2>Hizmetlerimiz ve Filomuz</h2>
+                <p class="section-sub">Size özel VIP ulaşım ve tur çözümlerimizi inceleyin.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="dark-card">
+                    <div class="icon-box"><i class="fa-solid fa-building-shield"></i></div>
+                    <h3>Hakkımızda</h3>
+                    <p>10 yılı aşkın tecrübemiz ve 10.000+ mutlu müşterimizle sunduğumuz güvenli yolculuk anlayışımız.</p>
+                    <a href="hakkimizda.html" class="btn-amber btn-sm">İNCELE</a>
+                </div>
+
+                <div class="dark-card">
+                    <div class="icon-box"><i class="fa-solid fa-car-side"></i></div>
+                    <h3>VIP Araç Filomuz</h3>
+                    <p>Özel tasarımlı Mercedes-Benz Vito VIP araçlarımızın donanım ve kapasite detaylarını görün.</p>
+                    <a href="araclar.html" class="btn-amber btn-sm">ARAÇLARI GÖR</a>
+                </div>
+
+                <div class="dark-card">
+                    <div class="icon-box"><i class="fa-solid fa-route"></i></div>
+                    <h3>Özel Tur Paketleri</h3>
+                    <p>Kapadokya, Bursa &amp; Uludağ ve Sapanca &amp; Maşukiye VIP tur paketlerimizi inceleyin.</p>
+                    <a href="turlar.html" class="btn-amber btn-sm">TURLARI GÖR</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>İLETİŞİM</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Beylikdüzü, İstanbul</p>
+                <p><i class="fa-regular fa-envelope"></i> info@guldallitravel.com</p>
+                <p><i class="fa-solid fa-phone"></i> +90 545 426 9571</p>
+                <p class="muted-small">İstek ve önerilerinizi bizimle paylaşabilirsiniz.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>GÜLDALLI TRAVEL</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">• Anasayfa</a></li>
+                    <li><a href="hakkimizda.html">• Hakkımızda</a></li>
+                    <li><a href="hizmetlerimiz.html">• Hizmetlerimiz</a></li>
+                    <li><a href="araclar.html">• Araçlar</a></li>
+                    <li><a href="turlar.html">• Turlar</a></li>
+                    <li><a href="iletisim.html">• İletişim</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>ARAÇLAR</h4>
+                <ul class="footer-links">
+                    <li><a href="araclar.html">• Mercedes-Benz Vito VIP</a></li>
+                    <li><a href="araclar.html">• Mercedes-Benz Vito VIP</a></li>
+                    <li><a href="araclar.html">• Mercedes-Benz Vito VIP</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>DENEYİMİNİZİ PAYLAŞIN</h4>
+                <p class="muted-small">Bizi tercih ettiğiniz için teşekkür ederiz. Deneyiminizi bizimle paylaşın!</p>
+                <a href="iletisim.html" class="btn-amber btn-sm">YETKİLİ İLE İLETİŞİME GEÇİN</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© Güldalli Travel - Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sağ Alt Hızlı Butonlar -->
+    <div class="floating-actions">
+        <a href="iletisim.html" class="float-btn chat-btn" title="İletişim"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/905454269571" target="_blank" class="float-btn wa-btn" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
